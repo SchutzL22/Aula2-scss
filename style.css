@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu {
+  background-color: #093e74;
+  padding: 16px;
+}
+.menu__nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .menu__nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+.menu__nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.menu__nav a:hover {
+  text-decoration: underline;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+}
+.galeria__item {
+  width: 150px;
+  height: 150px;
+  background-color: #093e74;
+  border-radius: 8px;
+}
+
+.conteudo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.card {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.card__avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #093e74;
+}
+.card__titulo {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+}
+.card__texto {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.card__botao {
+  background-color: #093e74;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card__botao:hover {
+  opacity: 0.85;
+}
+
+.rodape {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+
+.pagina {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.pagina__header {
+  background-color: #093e74;
+  color: white;
+  padding: 16px;
+}
+.pagina__principal {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+@media (max-width: 768px) {
+  .pagina__principal {
+    flex-direction: column;
+  }
+}
+.pagina__conteudo {
+  flex: 3;
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+.pagina__sidebar {
+  flex: 1;
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+.pagina__footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}/*# sourceMappingURL=style.css.map */

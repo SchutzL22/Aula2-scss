@@ -1,0 +1,179 @@
+// Cores e medidas base
+$cor-primaria: #093e74;
+$cor-fundo: #f4f6f8;
+$cor-texto: #333;
+$espacamento: 16px;
+
+// Helper para centralizar qualquer container
+@mixin centralizar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Reset básico
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// Configuração geral da página
+body {
+  background-color: $cor-fundo;
+  color: $cor-texto;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+// Menu de navegação
+.menu {
+  background-color: $cor-primaria;
+  padding: $espacamento;
+
+  // Links de navegação
+  &__nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// Galeria de imagens flexível
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $espacamento;
+  padding: $espacamento;
+
+  &__item {
+    width: 150px;
+    height: 150px;
+    background-color: $cor-primaria;
+    border-radius: 8px;
+  }
+}
+
+// Bloco principal da página
+.conteudo {
+  flex: 1;
+  @include centralizar;
+  padding: $espacamento;
+}
+
+// Card de perfil
+.card {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px;
+  width: 300px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  &__avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: $cor-primaria;
+  }
+
+  &__titulo {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+  }
+
+  &__texto {
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  &__botao {
+    background-color: $cor-primaria;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
+
+// Rodapé global
+.rodape {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: $espacamento;
+}
+
+// Layout completo com barra lateral
+.pagina {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  &__header {
+    background-color: $cor-primaria;
+    color: white;
+    padding: $espacamento;
+  }
+
+  &__principal {
+    flex: 1;
+    display: flex;
+    gap: $espacamento;
+    padding: $espacamento;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+
+  &__conteudo {
+    flex: 3;
+    background-color: white;
+    padding: $espacamento;
+    border-radius: 8px;
+  }
+
+  &__sidebar {
+    flex: 1;
+    background-color: white;
+    padding: $espacamento;
+    border-radius: 8px;
+  }
+
+  &__footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: $espacamento;
+  }
+}
